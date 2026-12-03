@@ -7,6 +7,8 @@
 
 I turn messy data into things people can trust. Mostly on **Databricks** and **Azure**, lately for AI.
 
+Now building [**Dataria**](https://github.com/dataria-app), a hands-on way to learn data engineering in Portuguese.
+
 | | |
 |:--|:--|
 | [**data-engineering-lab**](https://github.com/lucasfazzib/data-engineering-lab) | the open-source data stack, one Docker lab at a time |
